@@ -36895,5 +36895,13 @@
     "author": "sdking",
     "description": "Rich tables with merges, styles, and choice columns, wikilinks inside fenced code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sdkay/obsidian-rich-table"
+  },
+  {
+    "id": "html-v-editor",
+    "name": "HTML V Editor",
+    "author": "mandolin",
+    "description": "Edit and preview HTML/HTM files, Markdown html-v blocks, and embedded HTML files inside Obsidian.",
+    "repo": "mandolin/obsidian-html-v-editor"
   }
 ]
+
